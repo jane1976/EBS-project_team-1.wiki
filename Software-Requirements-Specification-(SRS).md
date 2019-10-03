@@ -1,4 +1,4 @@
-# Software Requirements Specification (SRS)
+**Software Requirements Specification (SRS)**
 The goal of the calculator is to automatically calculate the date when the term of copyright of the work will expire and the work will be made freely available for the public. 
 
 The calculator must: 
