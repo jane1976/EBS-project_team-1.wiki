@@ -25,3 +25,15 @@
 1. The app validates the record and its data content: (a) whether the record has all the necessary data elements available in the record (described in RULES-4), or, (b) whether the record is missing some important data elements (described in RULES-4).
 1. If the data content is not sufficient, the app will launch a Calculator user interface. 
 1. The app will send a message to the user interface along with the basic information about the work the validation was done. The message text is: _Due to lack of data, it is not possible to calculate the estimated copyright expiration date._
+
+***
+
+**USE CASE 3**
+* ID: CALC-3
+* Title: Calculating the date
+* Short description: The app will calculate the copyright expiration date upon request received from Estonian National Bibliography or e-catalogue ESTER.
+* Actors: System
+* Preconditions: Customer has found the work he/she is interested in from the Estonian National Bibliography or e-catalogue ESTER. He/she has opened the bibliographic record of the work in his/her web browser to see a description of this work and has clicked on button: "View rights"
+* Path: 
+1. The expiry date is being calculated based on rules (RULES-4).
+1. After the calculation is being done, the results will be sent to the user interface along with the basic information about the work to which the validation was done. The message text is: _Estimated copyright expiration date: dd.mm.yyyy_
