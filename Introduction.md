@@ -1,5 +1,3 @@
-Welcome to the EBS-project_team-1 wiki!
-
 # **CALCULATOR OF THE COPYRIGHT EXPIRATION DATE**
 
 ### Introduction
