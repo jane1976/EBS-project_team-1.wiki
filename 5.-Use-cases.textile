@@ -9,7 +9,6 @@
 2. User searches for the title from the catalogue until he/she founds the record of the work he/she is interested in.
 3. User opens the bibliographic record by clicking on the link. The bibliographic record with the summary information will be opened. |
 
-
 **USE CASE 2**
 
 | ID | CALC-2 |
