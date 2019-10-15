@@ -1,6 +1,6 @@
 **Project Plan**
 
-
+Waterfall 
 |  Week 36  | Forming a project team. Introducing the task. 
 Setting up goals, timeframe and creating project plan. |
 | Week 37 | Creating a description of an app as well as its functional and non-functional requirements. 
