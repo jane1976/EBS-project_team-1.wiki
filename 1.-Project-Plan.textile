@@ -2,14 +2,14 @@
 
 
 |  Week 36  | Forming a project team. Introducing the task. 
-Setting up goals, time frame and creating project plan. |
+Setting up goals, time frame and creating project plan. Setting up a Github wiki. |
 | Week 37 | Creating a description of an app as well as its functional and non-functional requirements. 
 Describing the rules of calculation and validation, which the app should be built on. |
 | Week 38 | Writing a code. 
 Testing and validating the results. |
 | Week 39 | Updating the description and code. Designing the application UI.
 Testing and validating the result. |
-| Week 40 | Setting up a Github wiki. Writing the documentation. 
+| Week 40 | Writing the documentation. 
 Launch of the app. |
 
 
